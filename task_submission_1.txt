@@ -1,0 +1,61 @@
+TASK 1: SQL Queries & CRUD Operations :
+---------------------------------------
+
+CREATE DATABASE student_db;
+
+USE student_db;
+
+CREATE TABLE students (
+student_id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(50),
+age INT,
+course VARCHAR(50),
+marks INT
+);
+
+INSERT INTO students (name, age, course, marks) VALUES
+('Ravi', 20, 'BCA', 85),
+('Sita', 22, 'BSc', 90),
+('Amit', 21, 'BCom', 75),
+('Neha', 23, 'BTech', 88),
+('Kiran', 20, 'BBA', 70);
+
+SELECT * FROM students;
+
+SELECT name, course FROM students;
+
+UPDATE students
+SET marks = 95
+WHERE student_id = 2;
+
+DELETE FROM students
+WHERE student_id = 5;
+
+TRUNCATE TABLE students;
+
+--------------------------------------------
+TASK 2: SQL Conditions & Operators :
+-------------------------------------------
+
+SELECT * FROM students WHERE age = 20;
+
+SELECT * FROM students WHERE marks != 85;
+
+SELECT * FROM students WHERE marks <> 85;
+
+SELECT * FROM students WHERE marks < 80;
+
+SELECT * FROM students WHERE marks > 80;
+
+SELECT * FROM students WHERE marks <= 90;
+
+SELECT * FROM students WHERE marks >= 75;
+
+SELECT * FROM students WHERE course = 'BCA';
+
+UPDATE students
+SET course = 'MCA'
+WHERE name = 'Ravi';
+
+DELETE FROM students
+WHERE name = 'Amit';
